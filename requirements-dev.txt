@@ -1,0 +1,7 @@
+# Everything needed to run the notebooks and generate the report on your own PC.
+# Install with:  pip install -r requirements-dev.txt
+-r requirements.txt
+requests
+ipykernel
+jupyter
+python-docx

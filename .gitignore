@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Deployment security
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pkl
+*.joblib
+data/raw/
+data/external/

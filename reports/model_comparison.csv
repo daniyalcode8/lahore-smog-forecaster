@@ -1,0 +1,7 @@
+Model,MAE,RMSE,R2
+Baseline 1: Yesterday's value,14.833,20.441,0.809
+Baseline 2: 7-day average,19.774,28.313,0.634
+Baseline 3: Monthly average,22.408,30.662,0.571
+Linear Regression,13.892,18.519,0.843
+Random Forest,13.997,19.783,0.821
+XGBoost,13.901,18.902,0.837

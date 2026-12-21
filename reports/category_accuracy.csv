@@ -1,0 +1,6 @@
+Model,Exact category accuracy,Within one level
+Linear Regression,0.8060836501901141,1.0
+Random Forest,0.7870722433460076,1.0
+XGBoost,0.7946768060836502,1.0
+Baseline: Yesterday's value,0.7566539923954373,1.0
+Baseline: 7-day average,0.7452471482889734,0.9961977186311787
